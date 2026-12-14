@@ -7,3 +7,6 @@ Configurações por loja: modo com fotos (todas as opções ativas e visíveis p
 
 ## Evolução do guia escolar
 LP institucional sem catálogo separado. Atalho Volta às Aulas destacado, CTA e WhatsApp flutuante. Contraste adaptativo somente nas letras sobrepostas à arte. Seleção de série, perguntas condicionais, faixas múltiplas por opção e classificação de essencial. Faixas de orçamento: referências opcionais por loja, ou estimativa dinâmica por série/preferências. Não incluir produto de outra faixa automaticamente. Confirmação de saída sem bloquear navegação, com opção de salvar localmente ou encaminhar ao WhatsApp. Não coletar escola ou nome do estudante.
+
+## Fluxo de orçamento e equipe
+Nenhum produto é adicionado automaticamente. Um grupo por etapa, variantes da faixa selecionada, adição explícita, painel lateral e barra fixa no celular. Estimativa pela soma dos custos mínimos, máximos e médios dos materiais recomendados; não constitui compra. Administração principal por loja, convites privados de uso único e 7 dias, senha escolhida no primeiro acesso e validada no servidor. O responsável encaminha o link privadamente ao e-mail indicado; envio automático por SMTP não configurado. Função Supabase equipe-loja valida identidade e papel em cada operação, convites armazenam só hash. Não expor service_role no frontend.
