@@ -4,3 +4,6 @@ Base Lovable/TanStack Start. LP independente, catálogo, /volta-as-aulas (també
 
 ## Apresentação do catálogo
 Configurações por loja: modo com fotos (todas as opções ativas e visíveis precisam de imagem antes de publicação) ou sem fotos (desvincula todas); nomes e características opcionais na apresentação, nomes internos e valores mantidos. Fotos em bucket privado com RLS e URLs assinadas temporárias. Admin configura fotos em Apresentação do Site. Catálogo indisponível se não conseguir carregar dados; não exibir itens desativados como fallback. Orçamento: limite opcional e salvar localmente a lista sem escola, observações ou dados pessoais. Ao duplicar variação em modo fotos, enviar sua imagem. Requer teste de upload real e conta administrativa.
+
+## Evolução do guia escolar
+LP institucional sem catálogo separado. Atalho Volta às Aulas destacado, CTA e WhatsApp flutuante. Contraste adaptativo somente nas letras sobrepostas à arte. Seleção de série, perguntas condicionais, faixas múltiplas por opção e classificação de essencial. Faixas de orçamento: referências opcionais por loja, ou estimativa dinâmica por série/preferências. Não incluir produto de outra faixa automaticamente. Confirmação de saída sem bloquear navegação, com opção de salvar localmente ou encaminhar ao WhatsApp. Não coletar escola ou nome do estudante.
