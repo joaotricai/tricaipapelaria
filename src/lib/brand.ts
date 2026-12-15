@@ -1,6 +1,6 @@
 // Identidade por projeto. Não contém credenciais nem dados de acesso.
 export const brand={
- name:'Papyrus Papelaria',shortName:'papyrus',descriptor:'PAPELARIA',initial:'p.',
+ name:'Papelaria Tricai',shortName:'tricai',descriptor:'PAPELARIA',initial:'t.',
  city:'Rio Claro',region:'SP',address:'Rua 8, 2129 — Santana, Rio Claro/SP',
  slug:'papyrus-rio-claro',demo:true,demoPhone:'5519999323790',logo:'',year:2027,
  colors:{ink:'#172b45',primary:'#304a89',paper:'#f8f5ee',accent:'#f6ba61',soft:'#d9e5d6'},
