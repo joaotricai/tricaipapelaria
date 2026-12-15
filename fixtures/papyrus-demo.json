@@ -1,0 +1,4188 @@
+{
+  "scope": "Papyrus — demonstração não oficial; valores estimados em 14/12/2026, não são ofertas da loja. Referências públicas de varejo e pesquisas de preços 2026; cada combinação não foi cotada individualmente.",
+  "sources": [
+    "https://www.procon.sp.gov.br/wp-content/uploads/2025/12/BAIXADA-SANTISTA.pdf",
+    "https://www.fortaleza.ce.gov.br/noticias/procon-fortaleza-encontra-variacao-de-481-nos-precos-do-material-escolar",
+    "https://correiapapelaria.com.br/servicos/lista-de-material-escolar",
+    "https://www.supernosso.com/utilidades-e-bazar/material-escolar-e-de-escritorio/papelaria",
+    "https://www.vitoria.es.gov.br/noticias/pesquisa-do-procon-vitoria-revela-variacao-de-quase-300-por-cento-nos-precos-de-material-escolar-55448"
+  ],
+  "products": [
+    {
+      "familia": "Lápis grafite",
+      "category": "Escrita",
+      "nome": "Lápis Bic Evolution",
+      "opcao": "HB",
+      "preco_centavos": 120,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "lapis",
+      "recomendacoes": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lápis grafite",
+      "category": "Escrita",
+      "nome": "Lápis Faber-Castell Ecolápis",
+      "opcao": "HB",
+      "preco_centavos": 190,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "lapis",
+      "recomendacoes": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lápis grafite",
+      "category": "Escrita",
+      "nome": "Lápis Faber-Castell Grip",
+      "opcao": "HB triangular",
+      "preco_centavos": 490,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "lapis",
+      "recomendacoes": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Borracha",
+      "category": "Escrita",
+      "nome": "Borracha Mercur Record",
+      "opcao": "Branca",
+      "preco_centavos": 170,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Borracha",
+      "category": "Escrita",
+      "nome": "Borracha Faber-Castell Max",
+      "opcao": "Branca",
+      "preco_centavos": 420,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Borracha",
+      "category": "Escrita",
+      "nome": "Borracha Pentel Hi-Polymer",
+      "opcao": "Com capa",
+      "preco_centavos": 690,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Apontador com depósito",
+      "category": "Escrita",
+      "nome": "Apontador Leo & Leo",
+      "opcao": "Com depósito",
+      "preco_centavos": 350,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "lapis",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Apontador com depósito",
+      "category": "Escrita",
+      "nome": "Apontador Faber-Castell",
+      "opcao": "Com depósito",
+      "preco_centavos": 490,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "lapis",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Apontador com depósito",
+      "category": "Escrita",
+      "nome": "Apontador Maped Shaker",
+      "opcao": "Duplo com depósito",
+      "preco_centavos": 950,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "lapis",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno universitário",
+      "category": "Cadernos e papel",
+      "nome": "Caderno Jandaia",
+      "opcao": "96 folhas",
+      "preco_centavos": 1490,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "caderno",
+      "recomendacoes": [
+        0,
+        2,
+        2,
+        4,
+        4,
+        4,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno universitário",
+      "category": "Cadernos e papel",
+      "nome": "Caderno Tilibra",
+      "opcao": "96 folhas · capa dura",
+      "preco_centavos": 1990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "caderno",
+      "recomendacoes": [
+        0,
+        2,
+        2,
+        4,
+        4,
+        4,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno universitário",
+      "category": "Cadernos e papel",
+      "nome": "Caderno Tilibra linha especial",
+      "opcao": "96 folhas · capa reforçada",
+      "preco_centavos": 2990,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "caderno",
+      "recomendacoes": [
+        0,
+        2,
+        2,
+        4,
+        4,
+        4,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno brochura",
+      "category": "Cadernos e papel",
+      "nome": "Caderno Animativa",
+      "opcao": "48 folhas",
+      "preco_centavos": 790,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "caderno",
+      "recomendacoes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno brochura",
+      "category": "Cadernos e papel",
+      "nome": "Caderno Tilibra D+",
+      "opcao": "96 folhas · capa dura",
+      "preco_centavos": 1290,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "caderno",
+      "recomendacoes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno brochura",
+      "category": "Cadernos e papel",
+      "nome": "Caderno Jandaia",
+      "opcao": "96 folhas · capa dura",
+      "preco_centavos": 1790,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "caderno",
+      "recomendacoes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caneta esferográfica",
+      "category": "Escrita",
+      "nome": "Caneta Compactor Economic",
+      "opcao": "Azul · 1,0 mm",
+      "preco_centavos": 120,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caneta esferográfica",
+      "category": "Escrita",
+      "nome": "Caneta Bic Cristal",
+      "opcao": "Azul · 1,0 mm",
+      "preco_centavos": 170,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caneta esferográfica",
+      "category": "Escrita",
+      "nome": "Caneta Pilot Super Grip",
+      "opcao": "Azul · 1,0 mm",
+      "preco_centavos": 1050,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caneta esferográfica preta",
+      "category": "Escrita",
+      "nome": "Caneta Compactor Economic",
+      "opcao": "Preta · 1,0 mm",
+      "preco_centavos": 120,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caneta esferográfica preta",
+      "category": "Escrita",
+      "nome": "Caneta Bic Cristal",
+      "opcao": "Preta · 1,0 mm",
+      "preco_centavos": 170,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caneta esferográfica preta",
+      "category": "Escrita",
+      "nome": "Caneta Pilot Super Grip",
+      "opcao": "Preta · 1,0 mm",
+      "preco_centavos": 1050,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caneta esferográfica vermelha",
+      "category": "Escrita",
+      "nome": "Caneta Compactor Economic",
+      "opcao": "Vermelha · 1,0 mm",
+      "preco_centavos": 120,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caneta esferográfica vermelha",
+      "category": "Escrita",
+      "nome": "Caneta Bic Cristal",
+      "opcao": "Vermelha · 1,0 mm",
+      "preco_centavos": 170,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caneta esferográfica vermelha",
+      "category": "Escrita",
+      "nome": "Caneta Pilot Super Grip",
+      "opcao": "Vermelha · 1,0 mm",
+      "preco_centavos": 1050,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Estojo",
+      "category": "Mochilas e estojos",
+      "nome": "Estojo Nylon",
+      "opcao": "1 compartimento",
+      "preco_centavos": 1490,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "estojo",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Estojo",
+      "category": "Mochilas e estojos",
+      "nome": "Estojo Duplo",
+      "opcao": "2 compartimentos",
+      "preco_centavos": 2990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "estojo",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Estojo",
+      "category": "Mochilas e estojos",
+      "nome": "Estojo Box",
+      "opcao": "Organizador reforçado",
+      "preco_centavos": 5490,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "estojo",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Mochila",
+      "category": "Mochilas e estojos",
+      "nome": "Mochila Escolar",
+      "opcao": "Básica · costas",
+      "preco_centavos": 5990,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "mochila",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Mochila",
+      "category": "Mochilas e estojos",
+      "nome": "Mochila Escolar",
+      "opcao": "Reforçada · 2 compartimentos",
+      "preco_centavos": 11990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "mochila",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Mochila",
+      "category": "Mochilas e estojos",
+      "nome": "Mochila Escolar",
+      "opcao": "Acolchoada · 3 compartimentos",
+      "preco_centavos": 21990,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "mochila",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Régua",
+      "category": "Organização",
+      "nome": "Régua Plástica",
+      "opcao": "30 cm",
+      "preco_centavos": 250,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Régua",
+      "category": "Organização",
+      "nome": "Régua Acrílica",
+      "opcao": "30 cm",
+      "preco_centavos": 490,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Régua",
+      "category": "Organização",
+      "nome": "Régua Flexível",
+      "opcao": "30 cm",
+      "preco_centavos": 990,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lápis de cor",
+      "category": "Arte e acessórios",
+      "nome": "Lápis de Cor Leo & Leo",
+      "opcao": "12 cores",
+      "preco_centavos": 990,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lápis de cor",
+      "category": "Arte e acessórios",
+      "nome": "Lápis de Cor Faber-Castell Ecolápis",
+      "opcao": "12 cores",
+      "preco_centavos": 1790,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lápis de cor",
+      "category": "Arte e acessórios",
+      "nome": "Lápis de Cor Faber-Castell Supersoft",
+      "opcao": "12 cores",
+      "preco_centavos": 3490,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Cola escolar",
+      "category": "Arte e acessórios",
+      "nome": "Cola Cola Escolar Acrilex",
+      "opcao": "40 g",
+      "preco_centavos": 390,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Cola escolar",
+      "category": "Arte e acessórios",
+      "nome": "Cola Tenaz",
+      "opcao": "35 g · branca líquida",
+      "preco_centavos": 650,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Cola escolar",
+      "category": "Arte e acessórios",
+      "nome": "Cola Tenaz",
+      "opcao": "110 g · branca líquida",
+      "preco_centavos": 1190,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Cola bastão",
+      "category": "Arte e acessórios",
+      "nome": "Cola Tris Stick",
+      "opcao": "10 g · bastão",
+      "preco_centavos": 350,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Cola bastão",
+      "category": "Arte e acessórios",
+      "nome": "Cola Faber-Castell",
+      "opcao": "10 g · bastão",
+      "preco_centavos": 850,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Cola bastão",
+      "category": "Arte e acessórios",
+      "nome": "Cola Pritt",
+      "opcao": "20 g · bastão",
+      "preco_centavos": 1390,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Tesoura",
+      "category": "Arte e acessórios",
+      "nome": "Tesoura Leo & Leo",
+      "opcao": "Sem ponta",
+      "preco_centavos": 690,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Tesoura",
+      "category": "Arte e acessórios",
+      "nome": "Tesoura Tris",
+      "opcao": "Sem ponta · cabo confortável",
+      "preco_centavos": 990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Tesoura",
+      "category": "Arte e acessórios",
+      "nome": "Tesoura Mundial",
+      "opcao": "Sem ponta · cabo ergonômico",
+      "preco_centavos": 1790,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Papel sulfite",
+      "category": "Cadernos e papel",
+      "nome": "Papel Sulfite Report",
+      "opcao": "A4 · 100 folhas",
+      "preco_centavos": 1090,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Papel sulfite",
+      "category": "Cadernos e papel",
+      "nome": "Papel Sulfite Chamex",
+      "opcao": "A4 · 100 folhas",
+      "preco_centavos": 1390,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Papel sulfite",
+      "category": "Cadernos e papel",
+      "nome": "Papel Sulfite Papel A4 Premium",
+      "opcao": "100 folhas · 90 g",
+      "preco_centavos": 1890,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno de desenho",
+      "category": "Cadernos e papel",
+      "nome": "Caderno Jandaia",
+      "opcao": "A4 · 40 folhas",
+      "preco_centavos": 1090,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno de desenho",
+      "category": "Cadernos e papel",
+      "nome": "Caderno Tilibra",
+      "opcao": "A4 · 48 folhas",
+      "preco_centavos": 1590,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno de desenho",
+      "category": "Cadernos e papel",
+      "nome": "Caderno de Desenho",
+      "opcao": "A4 · papel 140 g",
+      "preco_centavos": 2490,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Canetinhas hidrográficas",
+      "category": "Arte e acessórios",
+      "nome": "Canetinhas Gatte",
+      "opcao": "12 cores",
+      "preco_centavos": 1190,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Canetinhas hidrográficas",
+      "category": "Arte e acessórios",
+      "nome": "Canetinhas Compactor Neo Pen",
+      "opcao": "12 cores",
+      "preco_centavos": 1790,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Canetinhas hidrográficas",
+      "category": "Arte e acessórios",
+      "nome": "Canetinhas Faber-Castell Vai e Vem",
+      "opcao": "12 cores",
+      "preco_centavos": 3290,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lapiseira",
+      "category": "Escrita",
+      "nome": "Lapiseira Tris",
+      "opcao": "0,7 mm",
+      "preco_centavos": 690,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "lapiseira",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lapiseira",
+      "category": "Escrita",
+      "nome": "Lapiseira CIS Tecno",
+      "opcao": "0,7 mm",
+      "preco_centavos": 1290,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "lapiseira",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lapiseira",
+      "category": "Escrita",
+      "nome": "Lapiseira Pentel",
+      "opcao": "0,7 mm",
+      "preco_centavos": 2690,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "lapiseira",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Grafite para lapiseira",
+      "category": "Escrita",
+      "nome": "Grafite HB",
+      "opcao": "0,7 mm · tubo",
+      "preco_centavos": 250,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "lapiseira",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Grafite para lapiseira",
+      "category": "Escrita",
+      "nome": "CIS Grafite",
+      "opcao": "0,7 mm · tubo",
+      "preco_centavos": 490,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "lapiseira",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Grafite para lapiseira",
+      "category": "Escrita",
+      "nome": "Pentel Ain",
+      "opcao": "0,7 mm · tubo",
+      "preco_centavos": 1190,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "lapiseira",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caneta 4 cores",
+      "category": "Escrita",
+      "nome": "Caneta Multicor",
+      "opcao": "4 cores",
+      "preco_centavos": 590,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caneta 4 cores",
+      "category": "Escrita",
+      "nome": "Bic 4 Cores",
+      "opcao": "1,0 mm",
+      "preco_centavos": 1090,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caneta 4 cores",
+      "category": "Escrita",
+      "nome": "Bic 4 Cores Grip",
+      "opcao": "4 cores",
+      "preco_centavos": 1790,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Corretivo",
+      "category": "Escrita",
+      "nome": "Corretivo Líquido",
+      "opcao": "18 ml",
+      "preco_centavos": 450,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Corretivo",
+      "category": "Escrita",
+      "nome": "Corretivo Líquido",
+      "opcao": "18 ml · secagem rápida",
+      "preco_centavos": 690,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Corretivo",
+      "category": "Escrita",
+      "nome": "Corretivo Líquido",
+      "opcao": "18 ml · pincel preciso",
+      "preco_centavos": 990,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Marca-texto",
+      "category": "Escrita",
+      "nome": "Marca-texto Tris",
+      "opcao": "1 cor",
+      "preco_centavos": 390,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Marca-texto",
+      "category": "Escrita",
+      "nome": "CIS Lumini",
+      "opcao": "1 cor",
+      "preco_centavos": 590,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Marca-texto",
+      "category": "Escrita",
+      "nome": "Stabilo Boss",
+      "opcao": "1 cor",
+      "preco_centavos": 1290,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Pasta com elástico",
+      "category": "Organização",
+      "nome": "Pasta Plástica",
+      "opcao": "A4",
+      "preco_centavos": 450,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Pasta com elástico",
+      "category": "Organização",
+      "nome": "Dello",
+      "opcao": "A4 · elástico",
+      "preco_centavos": 790,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Pasta com elástico",
+      "category": "Organização",
+      "nome": "Pasta Reforçada",
+      "opcao": "A4 · elástico",
+      "preco_centavos": 1390,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Agenda escolar",
+      "category": "Organização",
+      "nome": "Agenda Escolar",
+      "opcao": "2027 · compacta",
+      "preco_centavos": 1490,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Agenda escolar",
+      "category": "Organização",
+      "nome": "Agenda Tilibra",
+      "opcao": "2027 · capa dura",
+      "preco_centavos": 2990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Agenda escolar",
+      "category": "Organização",
+      "nome": "Agenda Planner",
+      "opcao": "2027 · capa reforçada",
+      "preco_centavos": 5990,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno quadriculado",
+      "category": "Cadernos e papel",
+      "nome": "Caderno Quadriculado",
+      "opcao": "48 folhas",
+      "preco_centavos": 890,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "caderno",
+      "recomendacoes": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno quadriculado",
+      "category": "Cadernos e papel",
+      "nome": "Caderno Quadriculado",
+      "opcao": "96 folhas",
+      "preco_centavos": 1490,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "caderno",
+      "recomendacoes": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno quadriculado",
+      "category": "Cadernos e papel",
+      "nome": "Caderno Quadriculado",
+      "opcao": "96 folhas · capa dura",
+      "preco_centavos": 2290,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "caderno",
+      "recomendacoes": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno caligrafia",
+      "category": "Cadernos e papel",
+      "nome": "Caderno de Caligrafia",
+      "opcao": "40 folhas",
+      "preco_centavos": 590,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno caligrafia",
+      "category": "Cadernos e papel",
+      "nome": "Caderno de Caligrafia",
+      "opcao": "40 folhas · formato grande",
+      "preco_centavos": 990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Caderno caligrafia",
+      "category": "Cadernos e papel",
+      "nome": "Caderno de Caligrafia",
+      "opcao": "48 folhas · capa dura",
+      "preco_centavos": 1490,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Bloco de folhas pautadas",
+      "category": "Cadernos e papel",
+      "nome": "Bloco com Linhas",
+      "opcao": "50 folhas",
+      "preco_centavos": 590,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "apostila",
+      "recomendacoes": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Bloco de folhas pautadas",
+      "category": "Cadernos e papel",
+      "nome": "Bloco com Linhas",
+      "opcao": "50 folhas · A4",
+      "preco_centavos": 990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "apostila",
+      "recomendacoes": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Bloco de folhas pautadas",
+      "category": "Cadernos e papel",
+      "nome": "Bloco com Linhas",
+      "opcao": "50 folhas · papel premium",
+      "preco_centavos": 1690,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "apostila",
+      "recomendacoes": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Fichário",
+      "category": "Cadernos e papel",
+      "nome": "Fichário Escolar",
+      "opcao": "4 argolas",
+      "preco_centavos": 3990,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Fichário",
+      "category": "Cadernos e papel",
+      "nome": "Fichário Escolar",
+      "opcao": "4 argolas · capa dura",
+      "preco_centavos": 6990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Fichário",
+      "category": "Cadernos e papel",
+      "nome": "Fichário Organizador",
+      "opcao": "4 argolas · fechamento",
+      "preco_centavos": 11990,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Refil para fichário",
+      "category": "Cadernos e papel",
+      "nome": "Refil Pautado",
+      "opcao": "100 folhas",
+      "preco_centavos": 1190,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Refil para fichário",
+      "category": "Cadernos e papel",
+      "nome": "Refil Tilibra",
+      "opcao": "100 folhas",
+      "preco_centavos": 1790,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Refil para fichário",
+      "category": "Cadernos e papel",
+      "nome": "Refil Premium",
+      "opcao": "100 folhas · papel reforçado",
+      "preco_centavos": 2490,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Garrafa de água",
+      "category": "Mochilas e estojos",
+      "nome": "Squeeze",
+      "opcao": "500 ml",
+      "preco_centavos": 1690,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Garrafa de água",
+      "category": "Mochilas e estojos",
+      "nome": "Garrafa Escolar",
+      "opcao": "500 ml · vedação",
+      "preco_centavos": 2990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Garrafa de água",
+      "category": "Mochilas e estojos",
+      "nome": "Garrafa Térmica",
+      "opcao": "500 ml · inox",
+      "preco_centavos": 6990,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lancheira",
+      "category": "Mochilas e estojos",
+      "nome": "Lancheira Escolar",
+      "opcao": "Básica",
+      "preco_centavos": 2490,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lancheira",
+      "category": "Mochilas e estojos",
+      "nome": "Lancheira Térmica",
+      "opcao": "Alça ajustável",
+      "preco_centavos": 4990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lancheira",
+      "category": "Mochilas e estojos",
+      "nome": "Lancheira Térmica",
+      "opcao": "Reforçada",
+      "preco_centavos": 8990,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Etiquetas de identificação",
+      "category": "Organização",
+      "nome": "Etiquetas Escolares",
+      "opcao": "Cartela",
+      "preco_centavos": 490,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Etiquetas de identificação",
+      "category": "Organização",
+      "nome": "Etiquetas Escolares",
+      "opcao": "Cartela adesiva",
+      "preco_centavos": 890,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Etiquetas de identificação",
+      "category": "Organização",
+      "nome": "Etiquetas Escolares",
+      "opcao": "Cartela resistente à água",
+      "preco_centavos": 1490,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Giz de cera",
+      "category": "Arte e acessórios",
+      "nome": "Acrilex",
+      "opcao": "12 cores",
+      "preco_centavos": 690,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Giz de cera",
+      "category": "Arte e acessórios",
+      "nome": "Acrilex Big",
+      "opcao": "12 cores",
+      "preco_centavos": 990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Giz de cera",
+      "category": "Arte e acessórios",
+      "nome": "Giz de Cera Jumbo",
+      "opcao": "12 cores · triangular",
+      "preco_centavos": 1690,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Massinha de modelar",
+      "category": "Arte e acessórios",
+      "nome": "Acrilex Soft",
+      "opcao": "6 cores · 90 g",
+      "preco_centavos": 490,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Massinha de modelar",
+      "category": "Arte e acessórios",
+      "nome": "Massinha Soft",
+      "opcao": "6 cores · 180 g",
+      "preco_centavos": 990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Massinha de modelar",
+      "category": "Arte e acessórios",
+      "nome": "Massinha de Modelar",
+      "opcao": "6 cores · 300 g",
+      "preco_centavos": 1790,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Tinta guache",
+      "category": "Arte e acessórios",
+      "nome": "Guache Escolar",
+      "opcao": "6 cores · 15 ml",
+      "preco_centavos": 890,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Tinta guache",
+      "category": "Arte e acessórios",
+      "nome": "Acrilex",
+      "opcao": "6 cores · 15 ml",
+      "preco_centavos": 1390,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Tinta guache",
+      "category": "Arte e acessórios",
+      "nome": "Guache Escolar",
+      "opcao": "6 cores · 30 ml",
+      "preco_centavos": 2190,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Pincel escolar",
+      "category": "Arte e acessórios",
+      "nome": "Pincel Escolar",
+      "opcao": "Unidade · nº 6",
+      "preco_centavos": 350,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Pincel escolar",
+      "category": "Arte e acessórios",
+      "nome": "Pincel Escolar",
+      "opcao": "Unidade · nº 6 · cerdas macias",
+      "preco_centavos": 690,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Pincel escolar",
+      "category": "Arte e acessórios",
+      "nome": "Pincel Artístico",
+      "opcao": "Unidade · nº 6",
+      "preco_centavos": 1290,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Papel colorido",
+      "category": "Arte e acessórios",
+      "nome": "Papel Colorido",
+      "opcao": "Pacote · 10 folhas A4",
+      "preco_centavos": 590,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Papel colorido",
+      "category": "Arte e acessórios",
+      "nome": "Papel Color Set",
+      "opcao": "Pacote · 10 folhas",
+      "preco_centavos": 890,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Papel colorido",
+      "category": "Arte e acessórios",
+      "nome": "Papel Colorido",
+      "opcao": "Pacote · 10 folhas · maior gramatura",
+      "preco_centavos": 1490,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Cartolina",
+      "category": "Arte e acessórios",
+      "nome": "Cartolina",
+      "opcao": "Folha · 50 x 66 cm",
+      "preco_centavos": 150,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Cartolina",
+      "category": "Arte e acessórios",
+      "nome": "Cartolina Colorida",
+      "opcao": "Folha · 50 x 66 cm",
+      "preco_centavos": 200,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Cartolina",
+      "category": "Arte e acessórios",
+      "nome": "Papel Cartão",
+      "opcao": "Folha · 50 x 66 cm",
+      "preco_centavos": 390,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "arte",
+      "recomendacoes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Compasso",
+      "category": "Matemática e geometria",
+      "nome": "Compasso Escolar",
+      "opcao": "Simples",
+      "preco_centavos": 790,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Compasso",
+      "category": "Matemática e geometria",
+      "nome": "Compasso Maped",
+      "opcao": "Escolar",
+      "preco_centavos": 1790,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Compasso",
+      "category": "Matemática e geometria",
+      "nome": "Compasso de Precisão",
+      "opcao": "Com trava",
+      "preco_centavos": 3990,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Esquadro",
+      "category": "Matemática e geometria",
+      "nome": "Esquadro Escolar",
+      "opcao": "Par · plástico",
+      "preco_centavos": 490,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Esquadro",
+      "category": "Matemática e geometria",
+      "nome": "Esquadro Acrílico",
+      "opcao": "Par · 45° e 60°",
+      "preco_centavos": 990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Esquadro",
+      "category": "Matemática e geometria",
+      "nome": "Esquadro Técnico",
+      "opcao": "Par · acrílico reforçado",
+      "preco_centavos": 1990,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Transferidor",
+      "category": "Matemática e geometria",
+      "nome": "Transferidor Escolar",
+      "opcao": "180°",
+      "preco_centavos": 250,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Transferidor",
+      "category": "Matemática e geometria",
+      "nome": "Transferidor Acrílico",
+      "opcao": "180°",
+      "preco_centavos": 490,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Transferidor",
+      "category": "Matemática e geometria",
+      "nome": "Transferidor Técnico",
+      "opcao": "180° · reforçado",
+      "preco_centavos": 990,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Calculadora básica",
+      "category": "Matemática e geometria",
+      "nome": "Calculadora Básica",
+      "opcao": "8 dígitos",
+      "preco_centavos": 1490,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Calculadora básica",
+      "category": "Matemática e geometria",
+      "nome": "Calculadora de Bolso",
+      "opcao": "8 dígitos · solar",
+      "preco_centavos": 2490,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Calculadora básica",
+      "category": "Matemática e geometria",
+      "nome": "Calculadora de Mesa",
+      "opcao": "12 dígitos",
+      "preco_centavos": 4990,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Calculadora científica",
+      "category": "Matemática e geometria",
+      "nome": "Calculadora Científica",
+      "opcao": "Funções básicas",
+      "preco_centavos": 2990,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Calculadora científica",
+      "category": "Matemática e geometria",
+      "nome": "Calculadora Científica",
+      "opcao": "240 funções",
+      "preco_centavos": 5990,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Calculadora científica",
+      "category": "Matemática e geometria",
+      "nome": "Casio Científica",
+      "opcao": "Linha FX",
+      "preco_centavos": 12990,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Tesoura",
+      "category": "Arte e acessórios",
+      "nome": "Tesoura Escolar Leo & Leo",
+      "opcao": "Com ponta · 13 cm",
+      "preco_centavos": 890,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Tesoura",
+      "category": "Arte e acessórios",
+      "nome": "Tesoura Maped",
+      "opcao": "Com ponta · 15 cm",
+      "preco_centavos": 1390,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Tesoura",
+      "category": "Arte e acessórios",
+      "nome": "Tesoura Mundial",
+      "opcao": "Com ponta · 17 cm",
+      "preco_centavos": 2190,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Corretivo",
+      "category": "Escrita",
+      "nome": "Corretivo em Fita Tris",
+      "opcao": "Em fita · 5 m",
+      "preco_centavos": 790,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Corretivo",
+      "category": "Escrita",
+      "nome": "Corretivo em Fita CIS",
+      "opcao": "Em fita · 6 m",
+      "preco_centavos": 1290,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Corretivo",
+      "category": "Escrita",
+      "nome": "Corretivo em Fita Faber-Castell",
+      "opcao": "Em fita · 8 m",
+      "preco_centavos": 2490,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "geral",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": false,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lapiseira",
+      "category": "Escrita",
+      "nome": "Lapiseira Tris",
+      "opcao": "0,5 mm",
+      "preco_centavos": 690,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "lapiseira",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lapiseira",
+      "category": "Escrita",
+      "nome": "Lapiseira CIS",
+      "opcao": "0,5 mm",
+      "preco_centavos": 1290,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "lapiseira",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Lapiseira",
+      "category": "Escrita",
+      "nome": "Lapiseira Pentel",
+      "opcao": "0,5 mm",
+      "preco_centavos": 2690,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "lapiseira",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Grafite para lapiseira",
+      "category": "Escrita",
+      "nome": "Grafite HB",
+      "opcao": "0,5 mm · tubo",
+      "preco_centavos": 250,
+      "faixa": "economica",
+      "faixas": [
+        "economica"
+      ],
+      "preferencia": "lapiseira",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Grafite para lapiseira",
+      "category": "Escrita",
+      "nome": "Grafite CIS",
+      "opcao": "0,5 mm · tubo",
+      "preco_centavos": 490,
+      "faixa": "intermediaria",
+      "faixas": [
+        "intermediaria"
+      ],
+      "preferencia": "lapiseira",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    },
+    {
+      "familia": "Grafite para lapiseira",
+      "category": "Escrita",
+      "nome": "Grafite Pentel",
+      "opcao": "0,5 mm · tubo",
+      "preco_centavos": 1190,
+      "faixa": "premium",
+      "faixas": [
+        "premium"
+      ],
+      "preferencia": "lapiseira",
+      "recomendacoes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "essencial": true,
+      "unidade": "un."
+    }
+  ]
+}
